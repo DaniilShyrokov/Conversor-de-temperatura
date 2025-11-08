@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="conversão.css">
+    <title>Fahrenheit para Celsius</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th colspan="3">
+                <h2>Converter</h2>
+            </th>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <div class="links-container">
+                    <a href="CF.html" class="links">Celsius → Fahrenheit</a>
+                    <a href="FC.html" class="links links1">Fahrenheit → Celsius</a>
+                    <a href="CK.html" class="links">Celsius → Kelvin</a>
+                    <a href="KC.html" class="links">Kelvin → Celsius</a>
+                    <a href="FK.html" class="links">Fahrenheit → Kelvin</a>
+                    <a href="KF.html" class="links">Kelvin → Fahrenheit</a>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <div class="form">
+                    <form name="conversor">
+                        <label for="celf">Fahrenheit:</label>
+                        <input type="number" id="fahrc" oninput="fahrenheitc()" placeholder="Digite a temperatura">
+                
+                        <label for="celsius">Celsius:</label>
+                        <p id="cel">--</p>
+                    </form>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <script src="../script.js"></script>
+</body>
+</html>

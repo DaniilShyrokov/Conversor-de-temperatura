@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: black;
+}
+
+th h2 {
+    margin-bottom: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+td {
+    margin-bottom: 20px;
+} 
+
+.links-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.links {
+    display: inline-block;
+    width: 16.6%;
+    background: linear-gradient(135deg, #2eccbf, #27ae91);
+    color: white;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    min-width: 200px;
+    text-align: center;
+    padding: 10px 5px;
+}
+
+.links1 {
+    background: linear-gradient(135deg, #032522, #0a3f33);
+}
+
+.links:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(135deg, #5ca179, #25826d);
+}
+
+a {
+    text-decoration-line: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:20px;
+    font-weight: 500;
+    transition: 0.5s;
+}
+
+td {
+    background-color: black;
+}
+
+@media (max-width: 1250px) {
+    .links-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .links {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    th h2 {
+        font-size: 30px;
+    }
+}
+
+.form {
+    padding: 40px;
+}
+
+label {
+    color: azure;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+input {
+    font-size: 20px;
+    width: 210px;
+    border-radius: 5px;
+    height: 30px;
+    color: rgb(204, 202, 202);
+}
+
+#celf {
+    background-color: rgb(30, 30, 30);
+}
+
+#celk {
+    background-color: rgb(30, 30, 30);
+}
+
+#fahrc {
+    background-color: rgb(30, 30, 30);
+}
+
+#fahrk  {
+    background-color: rgb(30, 30, 30);
+}
+
+#kelvc {
+    background-color: rgb(30, 30, 30);
+}
+
+#kelvf {
+    background-color: rgb(30, 30, 30);
+}
+
+form {
+    margin: auto;
+    width:30%;
+}
+
+p {
+    color: white;
+}
+
+#fahr {
+    display: inline;
+    font-size: 30px;
+}
+
+#kelv {
+    display: inline;
+    font-size: 30px;
+}
+
+#cel {
+    display: inline;
+    font-size: 30px;
+}
+
+#kelv {
+    display: inline;
+    font-size: 30px;
+}
